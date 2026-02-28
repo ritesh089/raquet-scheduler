@@ -1,0 +1,28 @@
+[package]
+name = "tennis_scheduler"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+actix-web = "4"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+dotenv = "0.15"
+actix-rt = "2"
+diesel = { version = "2.1.0", features = ["postgres", "r2d2", "chrono"] }
+diesel-derive-enum = { version = "2.1.0", features = ["postgres"] }
+r2d2 = "0.8"
+uuid = { version = "1", features = ["v4"] }
+chrono = { version = "0.4", features = ["serde"] }
+derive_more = "0.99.17"
+paperclip = { version = "0.8", features = ["actix4"] }
+actix-cors = "0.6"
+bcrypt = "0.10"
+jsonwebtoken = "9.2"
+actix-web-httpauth = "0.8"
+lettre = { version = "0.11", features = ["tokio1-native-tls", "builder"] }
+tokio = { version = "1", features = ["full"] }
+rand = "0.8"
+futures-util = "0.3"
+
+
